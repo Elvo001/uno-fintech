@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elvo001.github.io/uno-fintech/sitemap.xml
